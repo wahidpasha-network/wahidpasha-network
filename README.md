@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:92400E&height=220&section=header&text=Wahid%20Pasha&fontSize=52&fontColor=ffffff&desc=Network%20Engineer&descSize=22" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:713F12&height=220&section=header&text=Wahid%20Pasha&fontSize=52&fontColor=ffffff&desc=Network%20Engineer&descSize=22" width="100%"/>
 
 **Riyadh, Saudi Arabia · 6 Years Experience · Saudi Council of Engineers Registered**
 
@@ -52,11 +52,7 @@ Network and IT Support Engineer with 6 years of experience across network operat
 - Site survey, installation support and acceptance testing documentation
 - Daily fault updates, ticket follow-up and service restoration confirmation
 
-| Role | Organization | Focus |
 ---|---|---|
-| **Network Engineer** | ACES Company — Client: Saudi Energy | Network operations, CCTV, access control |
-| **Network Engineer L2** | Wipro — Kotak Mahindra Bank | Network and infrastructure support |
-| **Telecom Engineer L1** | Sanvith / Tata Communications | Telecom operations, fiber and transport support |
 
 ---
 
@@ -91,7 +87,6 @@ Network and IT Support Engineer with 6 years of experience across network operat
 ## 🔬 Featured Labs
 
 | Lab | Level | What It Covers |
-|---|---|---|
 | [**fiber-optics-testing**](https://github.com/wahidpasha-network/fiber-optics-testing) | Advanced | OTDR, fiber microscope, OSA, LSPM, VFL, loss budget, inspection & cleaning |
 | [**dwdm-fiber-troubleshooting**](https://github.com/wahidpasha-network/dwdm-fiber-troubleshooting) | Advanced | Live Huawei DWDM, long-distance end-to-end fiber troubleshooting, OSNR, span loss |
 | [**enterprise-network-lab**](https://github.com/wahidpasha-network/enterprise-network-lab) | Advanced | Switch & router configuration for a complete small enterprise network |
@@ -114,5 +109,5 @@ Network and IT Support Engineer with 6 years of experience across network operat
 - Location: Riyadh, Saudi Arabia
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:92400E,100:000000&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:713F12,100:000000&height=100&section=footer" width="100%"/>
 </div>
