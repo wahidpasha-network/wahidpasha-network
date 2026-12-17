@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:075985,100:0EA5E9&height=230&section=header&text=Wahid%20Pasha&fontSize=52&fontColor=ffffff&desc=Network%20Engineer%20%7C%20Fiber%20Optics%20%26%20DWDM%20%7C%20IT%20Support&descSize=20&descAlignY=68&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:0EA5E9&height=220&section=header&text=Wahid%20Pasha&fontSize=52&fontColor=ffffff&desc=Network%20Engineer&descSize=22" width="100%"/>
 
 **Riyadh, Saudi Arabia · 6 Years Experience · Saudi Council of Engineers Registered**
 
@@ -82,5 +82,5 @@ Network and IT Support Engineer with 6 years of experience across network operat
 - Location: Riyadh, Saudi Arabia
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:0B1F3A&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:0B1F3A&height=100&section=footer" width="100%"/>
 </div>
