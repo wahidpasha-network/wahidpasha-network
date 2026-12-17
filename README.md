@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:0EA5E9&height=220&section=header&text=Wahid%20Pasha&fontSize=52&fontColor=ffffff&desc=Network%20Engineer&descSize=22" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:164E63&height=220&section=header&text=Wahid%20Pasha&fontSize=52&fontColor=ffffff&desc=Network%20Engineer&descSize=22" width="100%"/>
 
 **Riyadh, Saudi Arabia · 6 Years Experience · Saudi Council of Engineers Registered**
 
@@ -18,10 +18,41 @@ Network and IT Support Engineer with 6 years of experience across network operat
 
 ---
 
-## 🏢 Experience
+## 🏢 Professional Experience
 
-| Role | Organisation | Focus |
-|---|---|---|
+### 🔹 Network Engineer — ACES Company
+**Client: Saudi Energy · Riyadh, Saudi Arabia**
+
+- Network operations and site support for enterprise network infrastructure
+- Installation, configuration support and troubleshooting of network devices and connectivity
+- CCTV and access control systems support, including camera/access device connectivity issues
+- Fiber and structured cabling fault identification and coordination for restoration
+- VLAN, DHCP, DNS and IP addressing troubleshooting for users and systems
+- Coordination with vendors and client teams for incident resolution and site activities
+- Documentation of faults, root cause and resolution for operational records
+
+### 🔹 Network Engineer L2 — Wipro
+**Client: Kotak Mahindra Bank**
+
+- Level 2 network and infrastructure support for banking environment
+- Incident troubleshooting for LAN/WAN connectivity, VLANs, DHCP and DNS issues
+- VPN and firewall-related connectivity checks and escalation support
+- Active Directory user, group and access-related support coordination
+- Switch/router configuration support, link status checks and performance issue analysis
+- Ticket handling with SLA focus, escalation to L3/vendor teams when required
+- Root cause analysis and documentation of recurring network issues
+
+### 🔹 Telecom Engineer L1 — Sanvith / Tata Communications
+
+- Telecom operations support for fiber and transport network services
+- Fiber link fault identification, testing support and restoration coordination
+- OTDR and optical power level checks support for fiber fault location
+- DWDM/transport alarm monitoring support and escalation to NOC/field teams
+- End-to-end link troubleshooting coordination between sites and field engineers
+- Site survey, installation support and acceptance testing documentation
+- Daily fault updates, ticket follow-up and service restoration confirmation
+
+---|---|---|
 | **Network Engineer** | ACES Company — Client: Saudi Energy | Network operations, CCTV, access control |
 | **Network Engineer L2** | Wipro — Kotak Mahindra Bank | Network and infrastructure support |
 | **Telecom Engineer L1** | Sanvith / Tata Communications | Telecom operations, fiber and transport support |
@@ -82,5 +113,5 @@ Network and IT Support Engineer with 6 years of experience across network operat
 - Location: Riyadh, Saudi Arabia
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:0B1F3A&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,100:020617&height=100&section=footer" width="100%"/>
 </div>
