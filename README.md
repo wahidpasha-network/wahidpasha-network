@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Wahid Pasha
 
-<!--
-**wahidpasha-network/wahidpasha-network** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Network Engineer / IT Support Engineer
+Riyadh, Saudi Arabia | 6 Years of Experience
 
-Here are some ideas to get you started:
+Currently working at **ACES Company, Riyadh — Client: Saudi Energy**.
+Previously **Network Engineer L2 at Wipro** for Kotak Mahindra Bank, and **Telecom Engineer L1 at Sanvith / Tata Communications**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Hands-on Skills
+- VLANs, DHCP, DNS
+- VPN and Firewalls
+- Active Directory
+- Linux
+- Network troubleshooting and IT support
+- CCTV and Access Control systems
+
+### Education & Training
+- B.E. in Electronics & Communication Engineering
+- Saudi Council of Engineers registered
+- CCNA Training completed
+- Introduction to ITIL V4
+
+### Work Status
+- Transferable Iqama
+- Valid Saudi driving licence
+- Notice period: 1 week
+- Languages: English, Hindi, Kannada
+
+### What I am learning
+- Active Directory administration
+- Network labs and documentation
+- IT support best practices
