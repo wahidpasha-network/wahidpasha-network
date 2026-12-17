@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,100:164E63&height=220&section=header&text=Wahid%20Pasha&fontSize=52&fontColor=ffffff&desc=Network%20Engineer&descSize=22" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:92400E&height=220&section=header&text=Wahid%20Pasha&fontSize=52&fontColor=ffffff&desc=Network%20Engineer&descSize=22" width="100%"/>
 
 **Riyadh, Saudi Arabia · 6 Years Experience · Saudi Council of Engineers Registered**
 
-![Experience](https://img.shields.io/badge/Experience-6%20Years-0EA5E9?style=for-the-badge)
-![Location](https://img.shields.io/badge/Location-Riyadh%2C%20Saudi%20Arabia-075985?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Network%20%7C%20Fiber%20%7C%20DWDM-0B1F3A?style=for-the-badge)
+![Experience](https://img.shields.io/badge/Experience-6%20Years-B8860B?style=for-the-badge)
+![Location](https://img.shields.io/badge/Location-Riyadh%2C%20Saudi%20Arabia-111111?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Network%20%7C%20Fiber%20%7C%20DWDM-92400E?style=for-the-badge)
 
 </div>
 
@@ -113,5 +113,5 @@ Network and IT Support Engineer with 6 years of experience across network operat
 - Location: Riyadh, Saudi Arabia
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,100:020617&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:92400E,100:000000&height=100&section=footer" width="100%"/>
 </div>
