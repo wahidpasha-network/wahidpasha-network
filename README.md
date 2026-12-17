@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./Wahid_GitHub_Banner.png" alt="Wahid Pasha - Network Engineer" width="100%"/>
+<img src="./Wahid_GitHub_Banner_Pro.png" alt="Wahid Pasha - Network Engineer" width="100%"/>
 
 <br/>
 
@@ -10,29 +10,26 @@
 
 <img src="https://img.shields.io/badge/Experience-6%20Years-00B4FF?style=for-the-badge" alt="Experience"/>
 <img src="https://img.shields.io/badge/Location-Riyadh%2C%20Saudi%20Arabia-0A2540?style=for-the-badge" alt="Location"/>
-<img src="https://img.shields.io/badge/Notice%20Period-1%20Week-00C853?style=for-the-badge" alt="Notice Period"/>
-<img src="https://img.shields.io/badge/Iqama-Transferable-FF9100?style=for-the-badge" alt="Iqama"/>
+<img src="https://img.shields.io/badge/Network%20Engineering-Professional-00C853?style=for-the-badge" alt="Network Engineering"/>
 <img src="https://img.shields.io/badge/CCNA-Training%20Completed-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA Training"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 🚀 Professional Profile
 
-> Network Engineer / IT Support Engineer with **6 years of experience** across Saudi Arabia and India — keeping networks, users and security systems running.
+> Network Engineer / IT Support Engineer with **6 years of professional experience** across Saudi Arabia and India — specialising in network operations, infrastructure support and security systems.
 
-- 🏢 Currently: **ACES Company, Riyadh — Client: Saudi Energy**
-- 💼 Previously: **Network Engineer L2 at Wipro** for Kotak Mahindra Bank
-- 📡 Started as: **Telecom Engineer L1 at Sanvith / Tata Communications**
+- 🏢 **ACES Company, Riyadh — Client: Saudi Energy**
+- 💼 **Network Engineer L2 — Wipro** for Kotak Mahindra Bank
+- 📡 **Telecom Engineer L1 — Sanvith / Tata Communications**
 - 🎓 **B.E. Electronics & Communication Engineering**
 - 🏅 **Saudi Council of Engineers registered**
-- 🚗 Valid Saudi driving licence
-- 🗣️ English • Hindi • Kannada
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Core Expertise
 
 <div align="center">
 
@@ -52,40 +49,38 @@
 
 ---
 
-## 💼 Experience Journey
+## 💼 Professional Experience
 
-| Role | Company | Focus |
+| Role | Organisation | Focus |
 |---|---|---|
-| **Network Engineer** | ACES Company — Client: Saudi Energy, Riyadh | Network, CCTV & Access Control |
+| **Network Engineer** | ACES Company — Client: Saudi Energy, Riyadh | Network Operations, CCTV & Access Control |
 | **Network Engineer L2** | Wipro — Kotak Mahindra Bank | Infrastructure & Network Support |
-| **Telecom Engineer L1** | Sanvith / Tata Communications | Telecom Support |
+| **Telecom Engineer L1** | Sanvith / Tata Communications | Telecom Operations & Support |
 
 ---
 
 ## 🔥 Featured Labs
 
-| Project | What It Shows |
+| Project | Focus |
 |---|---|
-| 🌐 [**network-labs**](https://github.com/wahidpasha-network/network-labs) | VLANs, DHCP, DNS, VPN, firewalls & troubleshooting checklist |
+| 🌐 [**network-labs**](https://github.com/wahidpasha-network/network-labs) | VLANs, DHCP, DNS, VPN, firewalls & troubleshooting |
 | 🖥️ [**active-directory-labs**](https://github.com/wahidpasha-network/active-directory-labs) | Users, groups, OUs, Group Policy & DNS |
 | 🛟 [**it-support-notes**](https://github.com/wahidpasha-network/it-support-notes) | Windows, Linux, printers, tickets & user support |
 
 ---
 
-## 📈 Currently Learning
+## 📈 Technical Development
 
 - 🔐 Active Directory administration
-- 🌐 Advanced network labs & documentation
+- 🌐 Network design, labs & documentation
 - 🛡️ Firewall and VPN best practices
-- ☁️ IT support automation basics
+- ⚙️ IT operations and support excellence
 
 ---
 
 <div align="center">
 
-### ⚡ Open to Network Engineer / IT Support opportunities in Saudi Arabia ⚡
-
-**Riyadh • Jeddah • Dammam / Khobar** &nbsp;|&nbsp; **Notice Period: 1 Week** &nbsp;|&nbsp; **Transferable Iqama**
+### ⚡ Network Engineering • IT Support • Security Systems ⚡
 
 <br/>
 
