@@ -52,6 +52,7 @@ Network and IT Support Engineer with 6 years of experience across network operat
 - Site survey, installation support and acceptance testing documentation
 - Daily fault updates, ticket follow-up and service restoration confirmation
 
+| Role | Organization | Focus |
 ---|---|---|
 | **Network Engineer** | ACES Company — Client: Saudi Energy | Network operations, CCTV, access control |
 | **Network Engineer L2** | Wipro — Kotak Mahindra Bank | Network and infrastructure support |
