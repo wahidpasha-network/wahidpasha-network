@@ -78,6 +78,53 @@
 
 ---
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=wahidpasha-network&label=Profile%20Views&color=00B4FF&style=for-the-badge" alt="Profile Views"/>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=wahidpasha-network&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165"/>
+<img src="https://streak-stats.demolab.com?user=wahidpasha-network&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=wahidpasha-network&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%"/>
+
+</div>
+
+---
+
+## 🏆 Achievements & Highlights
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Saudi%20Council%20of%20Engineers-Registered-00C853?style=for-the-badge" alt="Saudi Council of Engineers"/>
+<img src="https://img.shields.io/badge/B.E.-Electronics%20%26%20Communication-0A2540?style=for-the-badge" alt="B.E."/>
+<img src="https://img.shields.io/badge/ACES%20Company-Saudi%20Energy%20Client-00B4FF?style=for-the-badge" alt="ACES"/>
+<img src="https://img.shields.io/badge/Ex--Wipro-Kotak%20Mahindra%20Bank-6A1B9A?style=for-the-badge" alt="Wipro"/>
+<img src="https://img.shields.io/badge/Tata%20Communications-Telecom%20Experience-D32F2F?style=for-the-badge" alt="Tata"/>
+
+</div>
+
+- 🌐 Network operations, CCTV and access control in Riyadh, Saudi Arabia
+- 🏦 Banking infrastructure support experience
+- 📡 Telecom operations and support experience
+- 🛠️ Hands-on: VLANs, DHCP/DNS, VPN, firewalls, Active Directory and Linux
+
+---
+
+## 🤝 Connect
+
+<div align="center">
+
+<a href="https://github.com/wahidpasha-network"><img src="https://img.shields.io/badge/GitHub-wahidpasha--network-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<img src="https://img.shields.io/badge/Riyadh-Saudi%20Arabia-00B4FF?style=for-the-badge" alt="Riyadh"/>
+
+</div>
+
 <div align="center">
 
 ### ⚡ Network Engineering • IT Support • Security Systems ⚡
