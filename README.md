@@ -52,7 +52,6 @@ Network and IT Support Engineer with 6 years of experience across network operat
 - Site survey, installation support and acceptance testing documentation
 - Daily fault updates, ticket follow-up and service restoration confirmation
 
----|---|---|
 
 ---
 
@@ -86,7 +85,9 @@ Network and IT Support Engineer with 6 years of experience across network operat
 
 ## 🔬 Featured Labs
 
+
 | Lab | Level | What It Covers |
+|---|---|---|
 | [**fiber-optics-testing**](https://github.com/wahidpasha-network/fiber-optics-testing) | Advanced | OTDR, fiber microscope, OSA, LSPM, VFL, loss budget, inspection & cleaning |
 | [**dwdm-fiber-troubleshooting**](https://github.com/wahidpasha-network/dwdm-fiber-troubleshooting) | Advanced | Live Huawei DWDM, long-distance end-to-end fiber troubleshooting, OSNR, span loss |
 | [**enterprise-network-lab**](https://github.com/wahidpasha-network/enterprise-network-lab) | Advanced | Switch & router configuration for a complete small enterprise network |
