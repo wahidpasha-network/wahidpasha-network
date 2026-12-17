@@ -15,6 +15,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="./Wahid_Professional_Profile_Graphic.jpg" alt="Wahid Pasha Professional Profile Graphic" width="520"/>
+
+</div>
+
 ---
 
 ## 🚀 Professional Profile
